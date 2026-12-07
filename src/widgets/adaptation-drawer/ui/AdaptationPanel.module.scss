@@ -1,0 +1,84 @@
+@use '@/shared/styles/variables' as *;
+@use '@/shared/styles/mixins' as *;
+
+.panel {
+  @include card;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.header {
+  @include flex-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.resetBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: $color-danger;
+  background: $color-danger-soft;
+  border: 1px solid $color-danger-border;
+  border-radius: $radius-sm;
+  cursor: pointer;
+  @include focus-ring;
+
+  &:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+}
+
+.empty {
+  margin: 0;
+  font-size: 0.86rem;
+  color: $color-text-muted;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.item {
+  padding: 10px 12px;
+  border: 1px solid $color-border;
+  border-radius: $radius-sm;
+  background: $color-surface-muted;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.83rem;
+}
+
+.itemTop {
+  @include flex-between;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.delta {
+  font-family: $font-mono;
+  color: $color-primary;
+}
+
+.meta {
+  color: $color-text-muted;
+  font-size: 0.78rem;
+}

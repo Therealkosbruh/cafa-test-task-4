@@ -1,0 +1,55 @@
+@use '@/shared/styles/variables' as *;
+@use '@/shared/styles/mixins' as *;
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid $color-border;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: $color-text;
+  @include focus-ring;
+}
+
+.logoText {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.langToggle {
+  display: inline-flex;
+  border: 1px solid $color-border;
+  border-radius: $radius-pill;
+  background: $color-surface;
+  padding: 3px;
+  gap: 2px;
+}
+
+.langBtn {
+  padding: 5px 12px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  border: none;
+  border-radius: $radius-pill;
+  background: transparent;
+  color: $color-text-muted;
+  cursor: pointer;
+  @include focus-ring;
+
+  &[data-active='true'] {
+    background: $color-hover-blue;
+    color: #ffffff;
+  }
+}

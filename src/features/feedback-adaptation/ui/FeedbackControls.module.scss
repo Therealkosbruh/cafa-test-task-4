@@ -1,0 +1,78 @@
+@use '@/shared/styles/variables' as *;
+@use '@/shared/styles/mixins' as *;
+
+.box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  background: $color-surface-muted;
+}
+
+.heading {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.disclaimer {
+  margin: 0;
+  font-size: 0.8rem;
+  color: $color-text-secondary;
+}
+
+.input {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 0.86rem;
+  background: $color-surface;
+  border: 1px solid $color-border-strong;
+  border-radius: $radius-sm;
+  @include focus-ring;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btnConfirm,
+.btnDispute,
+.btnNote {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  font-size: 0.83rem;
+  font-weight: 600;
+  border-radius: $radius-sm;
+  cursor: pointer;
+  @include focus-ring;
+}
+
+.btnConfirm {
+  background: $color-primary-soft;
+  color: $color-primary;
+  border: 1px solid $color-primary;
+}
+
+.btnDispute {
+  background: $color-warning-soft;
+  color: $color-warning;
+  border: 1px solid $color-warning-border;
+}
+
+.btnNote {
+  background: $color-accent-soft;
+  color: $color-accent;
+  border: 1px solid $color-accent;
+}
+
+.currentDelta {
+  font-size: 0.8rem;
+  font-family: $font-mono;
+  color: $color-text-secondary;
+}

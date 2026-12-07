@@ -1,0 +1,23 @@
+@use '@/shared/styles/mixins' as *;
+
+.page {
+  max-width: 1080px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 20px 20px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  @include mobile {
+    padding: 16px 14px 28px;
+    gap: 24px;
+  }
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}

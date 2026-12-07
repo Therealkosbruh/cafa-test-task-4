@@ -1,0 +1,81 @@
+@use '@/shared/styles/variables' as *;
+@use '@/shared/styles/mixins' as *;
+
+.box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  border: 1px dashed $color-border-strong;
+  border-radius: $radius-md;
+  background: $color-surface-muted;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: $color-text;
+  cursor: pointer;
+}
+
+.fileInput {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.uploadBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: $color-primary;
+  background: $color-surface;
+  border: 1px solid $color-primary;
+  border-radius: $radius-sm;
+  cursor: pointer;
+
+  &:hover {
+    background: $color-primary-soft;
+  }
+}
+
+.clearBtn {
+  padding: 4px 10px;
+  font-size: 0.8rem;
+  background: transparent;
+  border: 1px solid $color-border-strong;
+  border-radius: $radius-sm;
+  cursor: pointer;
+  color: $color-text-secondary;
+
+  &:hover {
+    background: $color-surface;
+  }
+}
+
+.metrics {
+  font-size: 0.82rem;
+  color: $color-text-secondary;
+  font-family: $font-mono;
+}
+
+.error {
+  font-size: 0.82rem;
+  color: $color-danger;
+}

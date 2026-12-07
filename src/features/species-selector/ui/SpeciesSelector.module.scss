@@ -1,0 +1,83 @@
+@use '@/shared/styles/variables' as *;
+@use '@/shared/styles/mixins' as *;
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+
+  @include tablet {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include mobile {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
+  padding: 20px;
+  text-align: left;
+  background: $color-surface;
+  border: 1.5px solid $color-border;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-sm;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+  @include focus-ring;
+
+  &:hover {
+    border-color: $color-hover-blue;
+    box-shadow: 0 0 0 3px $color-hover-blue-glow, $shadow-md;
+    transform: scale(1.02);
+  }
+}
+
+.topRow {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 14px;
+}
+
+.iconWrap {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  border-radius: $radius-md;
+  background: rgba(196, 201, 214, 0.08);
+  border: 1px solid rgba(196, 201, 214, 0.16);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.titles {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.name {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: $color-text;
+}
+
+.latin {
+  font-size: 0.8rem;
+  font-style: italic;
+  color: $color-text-muted;
+}
+
+.desc {
+  margin: 0;
+  font-size: 0.85rem;
+  color: $color-text-secondary;
+  line-height: 1.48;
+}

@@ -1,0 +1,135 @@
+@use '@/shared/styles/variables' as *;
+@use '@/shared/styles/mixins' as *;
+
+.card {
+  @include card;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.speciesNote {
+  margin: 0;
+  padding: 10px 12px;
+  font-size: 0.84rem;
+  color: $color-accent;
+  background: $color-accent-soft;
+  border-radius: $radius-sm;
+}
+
+.examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.examplesLabel {
+  font-size: 0.82rem;
+  color: $color-text-muted;
+}
+
+.exampleBtn {
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  background: $color-surface-muted;
+  border: 1px solid $color-border;
+  border-radius: $radius-pill;
+  cursor: pointer;
+  @include focus-ring;
+
+  &:hover {
+    border-color: $color-primary;
+    color: $color-primary;
+  }
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.textarea,
+.select {
+  width: 100%;
+  padding: 11px 14px;
+  font-size: 0.92rem;
+  background-color: $color-surface-muted;
+  border: 1px solid $color-border-strong;
+  border-radius: $radius-sm;
+  @include focus-ring;
+}
+
+.select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 40px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23c4c9d6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 16px 16px;
+  cursor: pointer;
+}
+
+.textarea {
+  min-height: 88px;
+  resize: vertical;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  padding: 6px 12px;
+  font-size: 0.83rem;
+  border: 1px solid $color-border-strong;
+  border-radius: $radius-pill;
+  background: $color-surface;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+  @include focus-ring;
+
+  &[data-selected='true'] {
+    background: $color-primary;
+    border-color: $color-primary;
+    color: #ffffff;
+  }
+}
+
+.submitBtn {
+  align-self: flex-start;
+  padding: 11px 22px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: $color-primary;
+  border: none;
+  border-radius: $radius-md;
+  cursor: pointer;
+  @include focus-ring;
+
+  &:hover:not(:disabled) {
+    background: $color-primary-hover;
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}

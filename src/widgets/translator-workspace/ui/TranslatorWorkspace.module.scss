@@ -1,0 +1,65 @@
+@use '@/shared/styles/variables' as *;
+@use '@/shared/styles/mixins' as *;
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  max-width: 720px;
+  margin: 12px auto 4px;
+}
+
+.title {
+  margin: 0;
+  font-size: 2.15rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: $color-text;
+
+  @include mobile {
+    font-size: 1.6rem;
+  }
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 0.96rem;
+  color: $color-text-secondary;
+  line-height: 1.6;
+}
+
+.stepWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.navRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.backBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: $color-text-secondary;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transform-origin: left center;
+  transition: transform 0.16s ease, color 0.16s ease;
+  @include focus-ring;
+
+  &:hover {
+    transform: scale(1.04);
+    color: $color-hover-blue;
+  }
+}

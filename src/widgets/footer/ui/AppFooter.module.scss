@@ -1,0 +1,23 @@
+@use '@/shared/styles/variables' as *;
+
+.footer {
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid $color-border;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  color: $color-text-muted;
+}
+
+.footerLink {
+  color: $color-text-secondary;
+  font-weight: 600;
+  transition: color 0.15s ease;
+
+  &:hover {
+    color: $color-hover-blue;
+    text-decoration: none;
+  }
+}

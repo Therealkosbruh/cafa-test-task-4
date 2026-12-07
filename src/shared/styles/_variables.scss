@@ -1,0 +1,48 @@
+$color-bg: var(--color-bg);
+$color-surface: var(--color-surface);
+$color-surface-elevated: var(--color-surface-elevated);
+$color-surface-muted: var(--color-surface-muted);
+$color-border: var(--color-border);
+$color-border-strong: var(--color-border-strong);
+
+$color-text: var(--color-text);
+$color-text-secondary: var(--color-text-secondary);
+$color-text-muted: var(--color-text-muted);
+
+$color-lilac: var(--color-lilac);
+$color-lilac-soft: var(--color-lilac-soft);
+
+$color-hover-blue: var(--color-hover-blue);
+$color-hover-blue-glow: var(--color-hover-blue-glow);
+
+$color-primary: var(--color-primary);
+$color-primary-hover: var(--color-primary-hover);
+$color-primary-soft: var(--color-primary-soft);
+
+$color-accent: var(--color-accent);
+$color-accent-soft: var(--color-accent-soft);
+
+$color-warning: var(--color-warning);
+$color-warning-soft: var(--color-warning-soft);
+$color-warning-border: var(--color-warning-border);
+
+$color-danger: var(--color-danger);
+$color-danger-soft: var(--color-danger-soft);
+$color-danger-border: var(--color-danger-border);
+
+$color-success: var(--color-success);
+$color-success-soft: var(--color-success-soft);
+
+$radius-sm: 8px;
+$radius-md: 14px;
+$radius-lg: 18px;
+$radius-pill: 999px;
+
+$shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.28);
+$shadow-md: 0 10px 28px rgba(0, 0, 0, 0.42);
+
+$bp-tablet: 960px;
+$bp-mobile: 640px;
+
+$font-sans: var(--font-nunito), -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+$font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;

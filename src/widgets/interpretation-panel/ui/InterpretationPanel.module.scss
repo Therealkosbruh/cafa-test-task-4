@@ -1,0 +1,262 @@
+@use '@/shared/styles/variables' as *;
+@use '@/shared/styles/mixins' as *;
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.summaryBanner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 20px;
+  background: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-lg;
+  flex-wrap: wrap;
+}
+
+.bannerLeft {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.speciesAvatar {
+  width: 56px;
+  height: 56px;
+  border-radius: $radius-md;
+  background: $color-surface-muted;
+  border: 1px solid $color-border-strong;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.bannerSubtitle {
+  font-size: 0.82rem;
+  color: $color-text-secondary;
+}
+
+.bannerTitle {
+  margin: 2px 0 0;
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: $color-text;
+}
+
+.statusPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: $radius-pill;
+  background: $color-success-soft;
+  color: $color-success;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.errorBox {
+  padding: 16px 18px;
+  border-radius: $radius-md;
+  background: $color-danger-soft;
+  border: 1px solid $color-danger-border;
+  color: $color-danger;
+  font-size: 0.9rem;
+}
+
+.warningBox {
+  padding: 16px 18px;
+  border-radius: $radius-md;
+  background: $color-warning-soft;
+  border: 1px solid $color-warning-border;
+  color: $color-warning;
+  font-size: 0.88rem;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.splitGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+
+  @include mobile {
+    grid-template-columns: 1fr;
+  }
+}
+
+.infoBlock {
+  padding: 18px 20px;
+  border: 1px solid $color-border;
+  border-radius: $radius-lg;
+  background: $color-surface;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: $color-text-secondary;
+}
+
+.infoHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: $color-text;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.infoIcon {
+  color: $color-primary;
+  flex-shrink: 0;
+}
+
+.translationCard {
+  padding: 22px 24px;
+  border: 1.5px solid $color-primary;
+  border-radius: $radius-lg;
+  background: linear-gradient(180deg, rgba(57, 120, 246, 0.14) 0%, #161f33 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.translationHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.translationTitle {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: $color-text;
+}
+
+.quote {
+  margin: 0;
+  align-self: flex-start;
+  padding: 8px 16px;
+  border-radius: $radius-pill;
+  background: rgba(57, 120, 246, 0.26);
+  color: #dbeafe;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.bodyText {
+  margin: 0;
+  font-size: 0.92rem;
+  color: $color-text-secondary;
+  line-height: 1.55;
+}
+
+.whyBox {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: $radius-md;
+  background: rgba(17, 21, 30, 0.45);
+  border: 1px solid $color-border;
+  font-size: 0.88rem;
+  color: $color-text-secondary;
+  line-height: 1.5;
+
+  strong {
+    color: $color-text;
+  }
+}
+
+.formulaBox {
+  padding: 14px 16px;
+  border-radius: $radius-md;
+  background: $color-surface-muted;
+  border: 1px solid $color-border;
+  font-size: 0.84rem;
+  color: $color-text-secondary;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  strong {
+    color: $color-text;
+  }
+}
+
+.formulaCode {
+  font-family: $font-mono;
+  color: #e2e8f0;
+  font-size: 0.86rem;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.subHeading {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: $color-text;
+}
+
+.altGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+
+  @include mobile {
+    grid-template-columns: 1fr;
+  }
+}
+
+.altCard {
+  padding: 16px 18px;
+  border: 1px solid $color-border;
+  border-radius: $radius-lg;
+  background: $color-surface;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.86rem;
+  color: $color-text-secondary;
+}
+
+.altIcon {
+  color: $color-warning;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.altBody {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  strong {
+    color: $color-text;
+    font-size: 0.92rem;
+  }
+}
+
+.sourcesList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.hintList {
+  margin: 0;
+  padding-left: 18px;
+}

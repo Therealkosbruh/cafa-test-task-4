@@ -1,0 +1,82 @@
+@use '@/shared/styles/variables' as *;
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 14px;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  background: $color-surface;
+}
+
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: $color-text;
+}
+
+.meta {
+  font-size: 0.8rem;
+  color: $color-text-muted;
+}
+
+.summary {
+  margin: 0;
+  font-size: 0.85rem;
+  color: $color-text-secondary;
+}
+
+.limit {
+  margin: 0;
+  font-size: 0.8rem;
+  color: $color-warning;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.verifyBtn {
+  padding: 4px 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: $color-accent;
+  background: $color-accent-soft;
+  border: 1px solid transparent;
+  border-radius: $radius-sm;
+  cursor: pointer;
+
+  &:hover:not(:disabled) {
+    border-color: $color-accent;
+  }
+
+  &:disabled {
+    opacity: 0.65;
+    cursor: default;
+  }
+}
+
+.statusOk {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: $color-success;
+}
+
+.statusWarn {
+  font-size: 0.78rem;
+  color: $color-warning;
+}

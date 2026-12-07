@@ -1,0 +1,103 @@
+{
+  "app": {
+    "brand": "EthoDecode",
+    "title": "Animal Signal Translator",
+    "subtitle": "Evidence-based interpretation of animal signals powered by verifiable ethology studies (DOI), transparent confidence scoring, and bounded adaptation. Select an animal species below to begin.",
+    "copyright": "© 2026 EthoDecode",
+    "githubLabel": "GitHub"
+  },
+  "species": {
+    "cat": {
+      "name": "Domestic Cat",
+      "shortDescription": "Subtle facial expressions (276 cataloged), ear and tail posture, and purr modulations."
+    },
+    "dog": {
+      "name": "Domestic Dog",
+      "shortDescription": "Asymmetric tail wagging, bark acoustics, and visual calming signals."
+    },
+    "dolphin": {
+      "name": "Bottlenose Dolphin",
+      "shortDescription": "Individual signature whistles, burst-pulse trains, and underwater jaw claps."
+    },
+    "raven": {
+      "name": "Common Raven",
+      "shortDescription": "Food-associated 'haa' yells and referential object-showing gestures."
+    }
+  },
+  "steps": {
+    "selectSpecies": "Select an animal species",
+    "backToSpecies": "Back to species",
+    "backToForm": "Edit signal",
+    "changeSpecies": "Change species"
+  },
+  "composer": {
+    "title": "Signal & Context Input",
+    "speciesNoteLabel": "Species-specific note:",
+    "examplesLabel": "Quick examples:",
+    "descriptionLabel": "Behavior or sound description",
+    "descriptionPlaceholder": "Describe what the animal is doing (posture, face, vocalization)...",
+    "featuresLabel": "Observed species features (multi-select)",
+    "contextLabel": "Situational context",
+    "submit": "Interpret signal",
+    "loadingTitle": "Analyzing signal...",
+    "loadingSubtitle": "Matching observed features, context, and species rules"
+  },
+  "audio": {
+    "label": "Audio signal (optional, Web Audio API)",
+    "upload": "Upload audio",
+    "analyzing": "Analyzing...",
+    "remove": "Remove",
+    "rhythmic": "rhythmic",
+    "nonRhythmic": "non-rhythmic",
+    "decodeError": "Unable to decode audio file. Please try WAV or MP3."
+  },
+  "result": {
+    "title": "Interpretation Result",
+    "inputSignalLabel": "Submitted signal",
+    "noText": "No text description provided",
+    "featuresPrefix": "Features:",
+    "noFeatures": "none matched in species database",
+    "audioPrefix": "Audio:",
+    "contextScopeLabel": "Context & rule coverage",
+    "contextPrefix": "Context:",
+    "rulesCountPrefix": "Species rules evaluated:",
+    "crossSpeciesTitle": "Cross-species warning:",
+    "insufficientTitle": "Insufficient verifiable data",
+    "speciesWhyLabel": "Why this is specific to this species:",
+    "confidenceLabel": "Hypothesis confidence",
+    "formulaTitle": "How confidence is calculated:",
+    "alternativesTitle": "Alternative explanations",
+    "whenLikely": "When likely:",
+    "sourcesTitle": "Verifiable scientific sources"
+  },
+  "source": {
+    "limitationPrefix": "Limitation:",
+    "openDoi": "Open DOI",
+    "verifyBtn": "Verify DOI via Crossref / OpenAlex",
+    "checking": "Checking Crossref/OpenAlex...",
+    "verified": "Verified",
+    "citations": "citations",
+    "fallback": "External registry unavailable - showing local metadata"
+  },
+  "feedback": {
+    "title": "Feedback & Weight Adaptation",
+    "disclaimerPrefix": "Feedback adjusts weight within a strict ±",
+    "disclaimerSuffix": "% cap and never turns a hypothesis into a scientific fact.",
+    "rationalePlaceholder": "Observation rationale (e.g., 'cat calmed down immediately after feeding')",
+    "doiPlaceholder": "DOI of a new verified source (optional, e.g., 10.1016/...)",
+    "confirmBtn": "Confirm (+4%)",
+    "disputeBtn": "Dispute (−4%)",
+    "addNoteBtn": "Add verified note (+6%)",
+    "currentDelta": "Current rule delta:",
+    "limit": "cap ±",
+    "edits": "edits:"
+  },
+  "adaptation": {
+    "title": "Adaptation Parameters",
+    "changesUnit": "changes",
+    "resetBtn": "Reset adaptation",
+    "empty": "No adaptation applied - using baseline scientific weights. Feedback changes will be logged here (persisted in localStorage).",
+    "species": "Species:",
+    "type": "Type:"
+  }
+}
